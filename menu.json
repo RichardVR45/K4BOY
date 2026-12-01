@@ -1,0 +1,11 @@
+{
+  "items": [
+    {
+      "name": "K4BOY",
+      "priority": 1,
+      "action": "bin/k4boy.sh",
+      "exitmenu": false,
+      "refresh": true
+    }
+  ]
+}
