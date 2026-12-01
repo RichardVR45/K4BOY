@@ -1,7 +1,6 @@
 # K4BOY
 
-A Game Boy emulator for the **Kindle 4 (non-touch)**, with a full-screen game menu
-and a Game Boy-style boot logo. K4BOY is built on [GNUboy](#credits).
+A Game Boy emulator for the **Kindle 4 (non-touch)**, K4BOY is built on [GNUboy](#credits).
 
 - Game menu with scrolling list and working saves
 - Picture drawn at 3x (480x432) on the 600x800 e-ink screen, with a clean 3x3 dither
