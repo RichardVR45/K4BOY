@@ -3,11 +3,10 @@
 A Game Boy emulator for the **Kindle 4 (non-touch)**, with a full-screen game menu
 and a Game Boy-style boot logo. K4BOY is built on [GNUboy](#credits).
 
-- Game menu with scrolling list, save-file markers, controls and credits screens
-- Boot logo that slides down the screen, like a real Game Boy
+- Game menu with scrolling list and working saves
 - Picture drawn at 3x (480x432) on the 600x800 e-ink screen, with a clean 3x3 dither
 - Plain black background and one full refresh at start-up, so the Kindle's own
-  screen never shows through
+  screen never bleed into emulation
 - Works from KUAL; nothing is installed outside its own folder
 
 K4BOY does **not** include any games. Use your own legally obtained backups.
@@ -51,19 +50,6 @@ In a game
 | Home | leave the game (back to the menu) |
 
 To save, use the game's own save option first, then press Home.
-
-## Personalise a release
-
-Everything you might want to change is in [`lib/config.sh`](lib/config.sh):
-
-```sh
-AUTHOR_NAME="Your Name"                      # shown on the credits screen
-AUTHOR_CONTACT="github.com/yourname/k4boy"   # optional
-SHOW_INTRO=1                                 # 0 skips the boot logo
-```
-
-The credits screen always names GNUboy and its authors (see `lib/credits.sh`).
-Please keep those lines in any redistribution.
 
 ## Troubleshooting
 
